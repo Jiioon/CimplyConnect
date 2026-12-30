@@ -1,0 +1,11 @@
+Name: Shuvo
+Email: shuvo@demo.com
+Password: 803699229
+Phone: 01700000019
+Bio: Book reader
+Institution: East West University
+Birthdate: 19-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0018
+Friend: DEMO0020

@@ -1,0 +1,11 @@
+Name: Tania
+Email: tania@demo.com
+Password: 329089590
+Phone: 01700000012
+Bio: Coffee and code
+Institution: East West University
+Birthdate: 12-03-2003
+Workplace: Student
+Region: Chattogram
+Friend: DEMO0011
+Friend: DEMO0013

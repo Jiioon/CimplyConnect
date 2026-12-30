@@ -1,0 +1,10 @@
+Name: Nayeem
+Email: nayeem@demo.com
+Password: 532493721
+Phone: 01700000015
+Bio: CSE student
+Institution: East West University
+Birthdate: 15-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0010

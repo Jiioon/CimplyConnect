@@ -1,0 +1,11 @@
+Name: Sabbir
+Email: sabbir@demo.com
+Password: 261288213
+Phone: 01700000011
+Bio: Loves cricket
+Institution: East West University
+Birthdate: 11-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0003
+Friend: DEMO0012

@@ -1,0 +1,12 @@
+Name: Priya
+Email: priya@demo.com
+Password: 735897852
+Phone: 01700000018
+Bio: Photography fan
+Institution: East West University
+Birthdate: 18-03-2003
+Workplace: Student
+Region: Chattogram
+Friend: DEMO0017
+Friend: DEMO0019
+Friend: DEMO0016

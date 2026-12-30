@@ -1,0 +1,11 @@
+Name: Imran
+Email: imran@demo.com
+Password: 396890967
+Phone: 01700000013
+Bio: Photography fan
+Institution: East West University
+Birthdate: 13-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0012
+Friend: DEMO0014

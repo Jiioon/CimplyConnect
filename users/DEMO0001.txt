@@ -1,0 +1,13 @@
+Name: Amina
+Email: amina@demo.com
+Password: 2318810068
+Phone: 01700000001
+Bio: Loves cricket
+Institution: East West University
+Birthdate: 01-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0002
+Friend: DEMO0003
+Friend: DEMO0008
+Request: DEMO0005

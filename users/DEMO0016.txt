@@ -1,0 +1,11 @@
+Name: Farhana
+Email: farhana@demo.com
+Password: 600295098
+Phone: 01700000016
+Bio: Loves cricket
+Institution: East West University
+Birthdate: 16-03-2003
+Workplace: Student
+Region: Chattogram
+Friend: DEMO0017
+Friend: DEMO0018

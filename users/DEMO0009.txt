@@ -1,0 +1,11 @@
+Name: Rakib
+Email: rakib@demo.com
+Password: 2861221084
+Phone: 01700000009
+Bio: Book reader
+Institution: East West University
+Birthdate: 09-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0008
+Friend: DEMO0010

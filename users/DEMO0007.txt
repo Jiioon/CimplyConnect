@@ -1,0 +1,12 @@
+Name: Fahim
+Email: fahim@demo.com
+Password: 2725618330
+Phone: 01700000007
+Bio: Coffee and code
+Institution: East West University
+Birthdate: 07-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0002
+Friend: DEMO0008
+Request: DEMO0001

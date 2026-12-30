@@ -1,0 +1,12 @@
+Name: Jannat
+Email: jannat@demo.com
+Password: 193486836
+Phone: 01700000010
+Bio: CSE student
+Institution: East West University
+Birthdate: 10-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0006
+Friend: DEMO0009
+Friend: DEMO0015

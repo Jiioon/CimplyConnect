@@ -1,0 +1,11 @@
+Name: Arif
+Email: arif@demo.com
+Password: 668096475
+Phone: 01700000017
+Bio: Coffee and code
+Institution: East West University
+Birthdate: 17-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0016
+Friend: DEMO0018

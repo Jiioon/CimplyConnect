@@ -1,0 +1,10 @@
+Name: Lamia
+Email: lamia@demo.com
+Password: 464692344
+Phone: 01700000014
+Bio: Book reader
+Institution: East West University
+Birthdate: 14-03-2003
+Workplace: Student
+Region: Chattogram
+Friend: DEMO0013

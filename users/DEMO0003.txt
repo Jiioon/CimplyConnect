@@ -1,0 +1,12 @@
+Name: Karim
+Email: karim@demo.com
+Password: 2454412822
+Phone: 01700000003
+Bio: Photography fan
+Institution: East West University
+Birthdate: 03-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0001
+Friend: DEMO0004
+Friend: DEMO0011

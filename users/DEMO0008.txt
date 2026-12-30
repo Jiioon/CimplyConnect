@@ -1,0 +1,12 @@
+Name: Mitu
+Email: mitu@demo.com
+Password: 2793419707
+Phone: 01700000008
+Bio: Photography fan
+Institution: East West University
+Birthdate: 08-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0007
+Friend: DEMO0009
+Friend: DEMO0001

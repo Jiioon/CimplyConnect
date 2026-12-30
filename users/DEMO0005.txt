@@ -1,0 +1,11 @@
+Name: Tanvir
+Email: tanvir@demo.com
+Password: 2590015576
+Phone: 01700000005
+Bio: CSE student
+Institution: East West University
+Birthdate: 05-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0004
+Friend: DEMO0006

@@ -1,0 +1,13 @@
+Name: Nusrat
+Email: nusrat@demo.com
+Password: 2522214199
+Phone: 01700000004
+Bio: Book reader
+Institution: East West University
+Birthdate: 04-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0002
+Friend: DEMO0003
+Friend: DEMO0005
+Request: DEMO0009

@@ -1,0 +1,12 @@
+Name: Sadia
+Email: sadia@demo.com
+Password: 2657816953
+Phone: 01700000006
+Bio: Loves cricket
+Institution: East West University
+Birthdate: 06-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0005
+Friend: DEMO0010
+Request: DEMO0001

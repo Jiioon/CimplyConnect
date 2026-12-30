@@ -1,0 +1,12 @@
+Name: Rahim
+Email: rahim@demo.com
+Password: 2386611445
+Phone: 01700000002
+Bio: Coffee and code
+Institution: East West University
+Birthdate: 02-03-2003
+Workplace: Student
+Region: Dhaka
+Friend: DEMO0001
+Friend: DEMO0004
+Friend: DEMO0007

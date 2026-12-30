@@ -1,0 +1,10 @@
+Name: Riya
+Email: riya@demo.com
+Password: 2430932277
+Phone: 01700000020
+Bio: CSE student
+Institution: East West University
+Birthdate: 20-03-2003
+Workplace: Student
+Region: Chattogram
+Friend: DEMO0019
